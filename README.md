@@ -57,6 +57,10 @@ The whole page is one HTML file, `index.html`. It uses no libraries, loads nothi
 
 The pitch of every voice was changed by code. The timing of the Arabic voice was also changed in the maqamat section.
 
+## Licence
+
+The code and the text of this page are under the [MIT License](LICENSE). The licence does not cover the voice recordings and the fonts, which keep the terms in the table above.
+
 ## Sources
 
 The page lists its sources at the end, with links.
